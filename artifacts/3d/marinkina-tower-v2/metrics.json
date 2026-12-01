@@ -1,0 +1,25 @@
+{
+  "file_bytes": 335352,
+  "file_kb_decimal": 335.4,
+  "triangles": 14696,
+  "gltf_vertices": 9982,
+  "meshes": 1,
+  "primitives": 9,
+  "materials": 9,
+  "textures": 0,
+  "animations": 0,
+  "required_extensions": [],
+  "bbox_gltf_local": {
+    "min": [
+      -3.25,
+      0.0,
+      -2.299999952316284
+    ],
+    "max": [
+      3.25,
+      7.310000419616699,
+      2.299999952316284
+    ]
+  },
+  "structural_check": "passed"
+}
