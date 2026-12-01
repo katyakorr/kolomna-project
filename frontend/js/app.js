@@ -357,9 +357,9 @@ async function renderPlacePage(id, modelOnly = false) {
             <a class="button dark" href="#map" onclick="pendingPlaceId=${Number(place.id)};selectMapTab('places')">Вернуться к карте города</a>
         </section>
     </div>`;
-    if (modelOnly && place.model_3d) {
+    if (place.model_3d) {
         const section = document.getElementById('place-model-section');
-        section?.scrollIntoView({ block: 'start', behavior: 'instant' });
+        if (modelOnly) section?.scrollIntoView({ block: 'start', behavior: 'instant' });
         const widget = section?.querySelector('.model-widget');
         if (widget) openModel(widget);
     }
@@ -404,6 +404,7 @@ function initHomePreview() {
             zoomControl: false, dragging: false, scrollWheelZoom: false,
             doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false
         }).setView([55.104, 38.765], 13);
+        homePreview.attributionControl.setPrefix(false);
         mapTiles().addTo(homePreview);
     });
     homePreviewObserver.observe(preview);
@@ -560,13 +561,18 @@ function clearActiveRoute() {
 }
 
 function mapTiles() {
-    return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap', maxZoom: 19 });
+    return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19 });
 }
 
 async function initMap() {
     // A delayed zoom update can move a marker back into a cluster while its popup opens.
     const map = L.map('map', { zoomControl: false, scrollWheelZoom: true, zoomAnimation: false }).setView([55.104, 38.765], 15);
     mapInstance = map;
+    map.attributionControl.setPrefix(false);
+    map.on('popupopen', ({ popup }) => {
+        const widget = popup.getElement().querySelector('.model-widget');
+        if (widget) openModel(widget);
+    });
     const notice = document.getElementById('map-tile-error');
     let failedTiles = 0;
     mapTiles().on('loading', () => { failedTiles = 0; }).on('tileerror', () => {

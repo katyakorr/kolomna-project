@@ -11,12 +11,10 @@ function modelBlock(place, height = 400, compact = false) {
         data-model-src="${esc(place.model_3d)}" data-model-label="${esc(label)}"
         style="--model-height:${height}px">
         <div class="model-stage">
-            <span class="model-placeholder" aria-hidden="true">3D</span>
-            ${place.model_poster ? `<img class="model-poster" src="${esc(place.model_poster)}" alt="${esc(label)} — превью модели" width="640" height="640" loading="lazy">` : ''}
             <p class="model-status" role="status" aria-live="polite" hidden></p>
         </div>
         <div class="model-footer">
-            <button class="model-launch" type="button" data-model-action="load">Открыть 3D <span aria-hidden="true">↗</span></button>
+            <button class="model-launch" type="button" data-model-action="load">Открыть 3D</button>
             <div class="model-toolbar" hidden>
                 <button type="button" data-model-action="rotate" aria-pressed="false">Вращение</button>
                 <button type="button" data-model-action="reset">Сбросить вид</button>
@@ -45,12 +43,10 @@ function releaseModel(widget) {
     if (state) { clearTimeout(state.timer); state.viewer?.remove(); modelStates.delete(widget); }
     widget.classList.remove('is-loading', 'is-ready', 'is-error');
     widget.removeAttribute('aria-busy');
-    const poster = widget.querySelector('.model-poster');
-    if (poster) poster.hidden = false;
     widget.querySelector('.model-toolbar').hidden = true;
     widget.querySelector('.model-status').hidden = true;
     const launch = widget.querySelector('.model-launch');
-    launch.hidden = false; launch.disabled = false; launch.textContent = 'Открыть 3D ↗';
+    launch.hidden = false; launch.disabled = false; launch.textContent = 'Открыть 3D';
     if (activeModelWidget === widget) activeModelWidget = null;
 }
 
@@ -65,8 +61,6 @@ function showModelError(widget, state, message, retry = true) {
     launch.disabled = !retry; launch.hidden = false;
     launch.textContent = retry ? 'Повторить загрузку' : '3D недоступно';
     widget.querySelector('.model-toolbar').hidden = true;
-    const poster = widget.querySelector('.model-poster');
-    if (poster) poster.hidden = false;
 }
 
 function webGLAvailable() {
@@ -127,8 +121,6 @@ async function openModel(widget) {
             widget.removeAttribute('aria-busy');
             status.textContent = 'Модель загружена. Можно вращать и приближать.'; status.hidden = true;
             launch.hidden = true;
-            const poster = widget.querySelector('.model-poster');
-            if (poster) poster.hidden = true;
             widget.querySelector('.model-toolbar').hidden = false;
             const rotate = widget.querySelector('[data-model-action="rotate"]');
             rotate.setAttribute('aria-pressed', 'false'); rotate.textContent = 'Вращение';
@@ -164,10 +156,6 @@ document.addEventListener('click', event => {
         rotate.setAttribute('aria-pressed', 'false'); rotate.textContent = 'Вращение';
     }
 });
-
-document.addEventListener('error', event => {
-    if (event.target.matches?.('.model-poster')) event.target.hidden = true;
-}, true);
 
 // Navigation and closed Leaflet popups remove the widget. Release its viewer
 // so hidden pages do not retain a rendering context or keep rotating.
