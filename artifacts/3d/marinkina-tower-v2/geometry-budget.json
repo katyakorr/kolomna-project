@@ -1,0 +1,606 @@
+[
+  {
+    "part": "Twenty-sided tower body",
+    "triangles": 3076
+  },
+  {
+    "part": "Battered limestone footing",
+    "triangles": 556
+  },
+  {
+    "part": "Limestone collar",
+    "triangles": 556
+  },
+  {
+    "part": "Continuous masonry behind corbels",
+    "triangles": 556
+  },
+  {
+    "part": "Lower cornice",
+    "triangles": 556
+  },
+  {
+    "part": "Overhanging gallery collar",
+    "triangles": 556
+  },
+  {
+    "part": "Upper brick gallery",
+    "triangles": 556
+  },
+  {
+    "part": "Timber roof ring",
+    "triangles": 556
+  },
+  {
+    "part": "Raised timber roof drum",
+    "triangles": 556
+  },
+  {
+    "part": "Lower shallow gallery roof",
+    "triangles": 236
+  },
+  {
+    "part": "Roof tip",
+    "triangles": 220
+  },
+  {
+    "part": "Narrow steep tent with flared foot",
+    "triangles": 196
+  },
+  {
+    "part": "Single thin sage-and-cream plate",
+    "triangles": 156
+  },
+  {
+    "part": "Kremlin wall body",
+    "triangles": 108
+  },
+  {
+    "part": "Wall limestone foundation",
+    "triangles": 108
+  },
+  {
+    "part": "Wall brick cap",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit.001",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit.002",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit.003",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit.004",
+    "triangles": 108
+  },
+  {
+    "part": "Wall arrow slit.005",
+    "triangles": 108
+  },
+  {
+    "part": "Wall lower slit",
+    "triangles": 108
+  },
+  {
+    "part": "Paving stone",
+    "triangles": 108
+  },
+  {
+    "part": "Paving stone.001",
+    "triangles": 108
+  },
+  {
+    "part": "Paving stone.002",
+    "triangles": 108
+  },
+  {
+    "part": "Paving stone.003",
+    "triangles": 108
+  },
+  {
+    "part": "Small roof finial",
+    "triangles": 80
+  },
+  {
+    "part": "Soft pitched wall roof",
+    "triangles": 80
+  },
+  {
+    "part": "Rounded tree crown",
+    "triangles": 80
+  },
+  {
+    "part": "Crown light lobe",
+    "triangles": 80
+  },
+  {
+    "part": "Sage bush",
+    "triangles": 80
+  },
+  {
+    "part": "Bush small lobe",
+    "triangles": 80
+  },
+  {
+    "part": "Small rear bush",
+    "triangles": 80
+  },
+  {
+    "part": "Quiet masonry accent",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.001",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.002",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.003",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.004",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.005",
+    "triangles": 44
+  },
+  {
+    "part": "Quiet masonry accent.006",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.001",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.002",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.003",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.004",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.005",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.006",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.007",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.008",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.009",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.010",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.011",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.012",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.013",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.014",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.015",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.016",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.017",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.018",
+    "triangles": 44
+  },
+  {
+    "part": "Limestone corbel.019",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.001",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.002",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.003",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.004",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.005",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.006",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.007",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.008",
+    "triangles": 44
+  },
+  {
+    "part": "Roof drum timber rib.009",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post.001",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier.001",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post.002",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier.002",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post.003",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier.003",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post.004",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier.004",
+    "triangles": 44
+  },
+  {
+    "part": "Outer wall timber roof post.005",
+    "triangles": 44
+  },
+  {
+    "part": "Inner wall masonry roof pier.005",
+    "triangles": 44
+  },
+  {
+    "part": "Wall roof supporting beam",
+    "triangles": 44
+  },
+  {
+    "part": "Wall roof supporting beam.001",
+    "triangles": 44
+  },
+  {
+    "part": "Recessed embrasure",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.001",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.002",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.003",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.004",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.005",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.006",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.007",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.008",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.009",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.010",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.011",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.012",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.013",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.014",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.015",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.016",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.017",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.018",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.019",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.020",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.021",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.022",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.023",
+    "triangles": 36
+  },
+  {
+    "part": "Recessed embrasure.024",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.001",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.002",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.003",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.004",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.005",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.006",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.007",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.008",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.009",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.010",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.011",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.012",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.013",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.014",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.015",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.016",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.017",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.018",
+    "triangles": 36
+  },
+  {
+    "part": "Gallery shadow slot.019",
+    "triangles": 36
+  },
+  {
+    "part": "Little tree trunk",
+    "triangles": 28
+  },
+  {
+    "part": "Roof timber post",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.001",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.002",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.003",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.004",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.005",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.006",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.007",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.008",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.009",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.010",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.011",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.012",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.013",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.014",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.015",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.016",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.017",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.018",
+    "triangles": 20
+  },
+  {
+    "part": "Roof timber post.019",
+    "triangles": 20
+  }
+]

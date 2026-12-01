@@ -136,7 +136,7 @@ function renderHome() {
         <section class="section about" id="about"><div>
             <div class="eyebrow">О городе</div><h2>Коломна.<br>В своём темпе.</h2>
             <p>Старинный город на берегу Оки, где история встречается с уютом, а каждая улица хранит особенную атмосферу.</p>
-        </div>${media('Вход на музейную фабрику коломенской пастилы', 350, 'media/about-1.jpg')}</section>
+        </div>${media('Старинные дома Коломны под осенними ветвями', 350, 'media/photos/IMG_0359.PNG')}</section>
         <div class="city-panorama">${media('Старо-Голутвин монастырь в Коломне', 520, 'media/photos/mesto6_1.jpeg')}</div>
         <div id="home-map-preview" aria-label="Обзор карты Коломны"></div>
         ${mapCta()}
@@ -148,8 +148,16 @@ function renderCatalog() {
     return `<div class="wrap catalog">
         <div class="catalog-head"><div><h1>Маршруты по городу</h1><p class="intro-copy">Выберите прогулку по интересам, времени и сезону.</p></div>
             <a class="button dark" href="#map">Посмотреть на карте</a></div>
-        <div class="filter-bar"><button class="filter-toggle" id="catalog-filter-toggle" aria-expanded="true" aria-controls="catalog-filters">Фильтры</button><span class="filter-found" id="catalog-found" role="status">Найдено: …</span></div>
-        <div class="filter-panel open" id="catalog-filters"></div>
+        <section class="catalog-filter" aria-labelledby="catalog-filter-heading">
+            <div class="catalog-filter-header">
+                <h2 id="catalog-filter-heading"><button type="button" class="catalog-filter-toggle" id="catalog-filter-toggle" aria-expanded="true" aria-controls="catalog-filters">Фильтры</button></h2>
+                <div class="catalog-filter-summary">
+                    <span id="catalog-found" role="status">Найдено: …</span>
+                    <button type="button" class="catalog-reset" id="catalog-reset" aria-disabled="true">Сбросить</button>
+                </div>
+            </div>
+            <div class="catalog-filter-panel" id="catalog-filters"></div>
+        </section>
         <div class="route-grid" id="catalog-routes"><p class="empty" role="status">Загрузка…</p></div>
     </div>`;
 }
@@ -412,9 +420,10 @@ async function loadCatalogRoutes() {
     const container = document.getElementById('catalog-routes');
     const panel = document.getElementById('catalog-filters');
     const found = document.getElementById('catalog-found');
+    const reset = document.getElementById('catalog-reset');
     document.getElementById('catalog-filter-toggle').onclick = event => {
-        const open = panel.classList.toggle('open');
-        event.currentTarget.setAttribute('aria-expanded', String(open));
+        panel.hidden = !panel.hidden;
+        event.currentTarget.setAttribute('aria-expanded', String(!panel.hidden));
     };
     container.innerHTML = '<p class="empty" role="status">Загрузка…</p>';
     found.textContent = 'Найдено: …';
@@ -436,26 +445,30 @@ async function loadCatalogRoutes() {
         ['duration', 'Длительность', [['short', 'До 2 часов'], ['long', 'От 2 часов']]]
     ];
     panel.innerHTML = groups.map(([key, label, options]) => options.length
-        ? `<div class="catalog-filter-group" role="group" aria-label="${label}"><span>${label}</span><div>${options.map(([value, name]) =>
-            `<button type="button" class="chip" data-filter="${key}" data-value="${esc(value)}">${esc(name)}</button>`
-        ).join('')}</div></div>` : '').join('') + '<button type="button" class="chip catalog-reset">Сбросить</button>';
+        ? `<div class="catalog-filter-group" data-group="${key}" role="group" aria-label="${label}"><span>${label}</span><div>${options.map(([value, name]) =>
+            `<button type="button" class="catalog-chip" data-filter="${key}" data-value="${esc(value)}">${esc(name)}</button>`
+        ).join('')}</div></div>` : '').join('');
     const draw = () => {
         const list = routes.filter(matchesCatalogFilters);
         found.textContent = `Найдено: ${list.length}`;
+        reset.setAttribute('aria-disabled', String(!Object.values(catalogFilters).some(Boolean)));
         container.innerHTML = list.length ? list.map(routeCard).join('')
             : `<p class="empty">${routes.length ? 'По выбранным фильтрам ничего не найдено.' : 'Маршруты не найдены.'}</p>`;
         panel.querySelectorAll('[data-filter]').forEach(button => {
             const selected = catalogFilters[button.dataset.filter] === button.dataset.value;
-            button.classList.toggle('active', selected);
             button.setAttribute('aria-pressed', String(selected));
         });
     };
     panel.onclick = event => {
-        const button = event.target.closest('button');
+        const button = event.target.closest('button[data-filter]');
         if (!button) return;
         const { filter, value } = button.dataset;
-        if (filter) catalogFilters[filter] = catalogFilters[filter] === value ? '' : value;
-        else Object.keys(catalogFilters).forEach(key => { catalogFilters[key] = ''; });
+        catalogFilters[filter] = catalogFilters[filter] === value ? '' : value;
+        draw();
+    };
+    reset.onclick = () => {
+        if (reset.getAttribute('aria-disabled') === 'true') return;
+        Object.keys(catalogFilters).forEach(key => { catalogFilters[key] = ''; });
         draw();
     };
     draw();

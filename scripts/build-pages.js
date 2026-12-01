@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { parseDump } = require('./import-project-data');
 const { assets } = require('../backend/models');
-const { placeData } = require('../backend/site-data');
+const { placeData, routeData } = require('../backend/site-data');
 const { qrPath, hotelQr } = require('../backend/hotel-qr');
 const vendorAssets = require('../backend/vendor-assets');
 
@@ -27,6 +27,7 @@ function createSnapshot() {
     }).sort((a, b) => a.id - b.id);
     const byId = new Map(places.map(place => [place.id, place]));
     const routes = tables.route.rows.map(row => {
+        const route = routeData(row);
         const points = tables.route_point.rows.filter(point => point.route_id === row.id)
             .sort((a, b) => Number(a.order_number) - Number(b.order_number))
             .map(point => {
@@ -39,9 +40,9 @@ function createSnapshot() {
                 };
             });
         return {
-            ...row, id:Number(row.id), route_category_id:numeric(row.route_category_id),
-            category:categories.get(row.route_category_id) || null, length_km:numeric(row.length_km),
-            image_url:relativeMedia(row.image_url), points, points_count:points.length,
+            ...route, id:Number(route.id), route_category_id:numeric(route.route_category_id),
+            category:categories.get(route.route_category_id) || null,
+            image_url:relativeMedia(route.image_url), points, points_count:points.length,
             total_minutes:points.reduce((sum, point) => sum + (point.stay_minutes || 0), 0)
         };
     }).sort((a, b) => a.id - b.id);
@@ -60,8 +61,9 @@ function buildPages(outDir = path.join(ROOT, 'dist')) {
     }
     function copy(source, file) { write(file, fs.readFileSync(source)); }
     const images = new Set(['media/hero.jpg', 'media/about-1.jpg', 'media/about-2.jpg',
-        'media/kremlin-sunset.webp', 'media/routes-background.webp']);
+        'media/kremlin-sunset.webp', 'media/routes-background.webp', 'media/catalog-kremlin.webp', 'media/photos/IMG_0359.PNG']);
     for (const place of snapshot.places) for (const image of [place.image_url, place.image_2_url]) if (image) images.add(image);
+    images.add('media/логотипзел.svg');
     for (const route of snapshot.routes) if (route.image_url) images.add(route.image_url);
     const font = 'fonts/Playfair/Playfair-VariableFont_opsz,wdth,wght.ttf';
     copy(path.join(FRONTEND, font), font);

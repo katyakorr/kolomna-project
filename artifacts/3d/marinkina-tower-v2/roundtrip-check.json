@@ -1,0 +1,19 @@
+{
+  "imported_meshes": 1,
+  "triangles": 14696,
+  "world_bounds": {
+    "min": [
+      -3.25,
+      -2.299999952316284,
+      0.0
+    ],
+    "max": [
+      3.25,
+      2.299999952316284,
+      7.310000419616699
+    ]
+  },
+  "roundtrip": "passed",
+  "continuous_gallery_joint_rays": 2160,
+  "triangle_budget_15000": true
+}
